@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Alika Nurfadillah</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-pink-100 via-purple-100 to-blue-100 text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-white/70 backdrop-blur sticky top-0 shadow-sm">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-xl font-bold text-pink-600">
+        Alika<span class="text-purple-500">.</span>
+      </h1>-
+
+      <div class="space-x-5 text-sm">
+        <a href="index.html" class="hover:text-pink-600">Home</a>
+        <a href="blog.html" class="hover:text-purple-600">Blog</a>
+        <a href="cv.html" class="hover:text-blue-600">CV</a>
+        <a href="contact.html" class="text-pink-600 font-semibold">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HEADER -->
+  <section class="text-center py-12">
+    <h1 class="text-4xl font-bold">Hubungi Saya</h1>
+    <p class="mt-2 text-gray-600">
+      Silakan hubungi saya atau kirim pesan melalui form
+    </p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="max-w-6xl mx-auto px-6 pb-16 grid md:grid-cols-2 gap-8">
+
+    <!-- KIRI (INFO KONTAK) -->
+    <div class="bg-white/80 backdrop-blur p-8 rounded-3xl shadow-lg">
+
+      <img src="tegursapa.jpeg"
+        class="w-24 h-24 rounded-full mx-auto object-cover border-4 border-pink-300 mb-4">
+
+      <h2 class="text-center text-xl font-bold">Alika Nurfadillah</h2>
+      <p class="text-center text-gray-500 text-sm mb-6">Mahasiswa</p>
+
+      <div class="space-y-4 text-sm">
+
+        <div class="p-4 rounded-xl bg-pink-100">
+          <p class="font-semibold text-pink-600">Email</p>
+          <p class="text-gray-700 break-all">alikanurfadillah7@gmail.com</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-purple-100">
+          <p class="font-semibold text-purple-600">Instagram</p>
+          <p class="text-gray-700">@alikaanfd</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-green-100">
+          <p class="font-semibold text-green-600">WhatsApp</p>
+          <p class="text-gray-700">Klik untuk chat langsung</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- KANAN (FORM) -->
+    <div class="bg-white/80 backdrop-blur p-8 rounded-3xl shadow-lg">
+
+      <h3 class="text-xl font-bold mb-6 text-center">Kirim Pesan</h3>
+
+      <form onsubmit="kirimData(event)" class="space-y-4">
+
+        <input type="text" placeholder="Nama"
+          class="w-full p-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-pink-400" required>
+
+        <input type="email" placeholder="Email"
+          class="w-full p-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-purple-400" required>
+
+        <textarea rows="4" placeholder="Pesan"
+          class="w-full p-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-blue-400" required></textarea>
+
+        <button type="submit"
+          class="w-full bg-gradient-to-r from-pink-500 to-purple-500 text-white py-3 rounded-xl font-semibold hover:opacity-90 transition">
+          Kirim Pesan
+        </button>
+
+      </form>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 text-gray-600 text-sm">
+    © 2026 Alika Nurfadillah
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function kirimData(event){
+      event.preventDefault();
+      alert("Pesan berhasil dikirim");
+    }
+  </script>
+
+</body>
+</html>
